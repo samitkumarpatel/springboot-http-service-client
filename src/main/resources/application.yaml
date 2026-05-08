@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: springboot-http-service-client
+  threads:
+    virtual:
+      enabled: true
+
+  cache:
+    type: simple
+
